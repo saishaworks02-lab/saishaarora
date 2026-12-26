@@ -202,7 +202,7 @@ h1 {
   flex-direction: column;
   align-items: center;
   gap: 8px;
-  width: 68px;
+  width: 150px;
   color: #fff;
   font-size: 0.62rem;
   letter-spacing: 0.02em;
@@ -211,15 +211,16 @@ h1 {
 
 .avatar-media {
   position: relative;
-  width: 64px;
-  height: 64px;
+  width: 104px;
+  height: 104px;
   border-radius: 50%;
   overflow: hidden;
   background: linear-gradient(135deg, rgba(246, 211, 194, 0.22), rgba(255, 255, 255, 0.05));
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 247, 243, 0.38);
   display: grid;
   place-items: center;
-  transition: transform 140ms ease, border-color 140ms ease;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28), 0 0 0 4px rgba(255, 247, 243, 0.07);
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
 }
 
 .avatar-fallback {
@@ -238,6 +239,8 @@ h1 {
 
 .link-avatar:hover .avatar-media {
   transform: translateY(-2px);
+  border-color: rgba(255, 239, 230, 0.82);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.34), 0 0 0 5px rgba(246, 211, 194, 0.14);
 }
 
 .link-avatar:active .avatar-media {
@@ -255,7 +258,30 @@ h1 {
 }
 
 .avatar-label {
+  display: inline-flex;
+  min-height: 36px;
+  align-items: center;
+  justify-content: center;
+  padding: 7px 9px;
+  border: 1px solid rgba(255, 247, 243, 0.24);
+  border-radius: 999px;
+  background: linear-gradient(135deg, rgba(255, 247, 243, 0.16), rgba(255, 247, 243, 0.07));
+  color: #fffaf7;
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: 0.025em;
+  line-height: 1.1;
+  white-space: nowrap;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 5px 16px rgba(0, 0, 0, 0.2);
   text-align: center;
+  transition: background 180ms ease, border-color 180ms ease, transform 180ms ease;
+}
+
+.link-avatar:hover .avatar-label {
+  background: linear-gradient(135deg, rgba(246, 211, 194, 0.28), rgba(255, 247, 243, 0.12));
+  border-color: rgba(255, 239, 230, 0.5);
+  transform: translateY(-1px);
 }
 
 .reveal {
